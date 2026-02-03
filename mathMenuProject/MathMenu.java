@@ -6,7 +6,7 @@ public class MathMenu {
         Scanner sc = new Scanner(System.in);
 
         while (true) {
-            System.out.println("\nMenu:");
+            System.out.println("\nMath Menu App:");
             System.out.println("1) Fibonacci");
             System.out.println("2) Factorial");
             System.out.println("3) Multiplication table");
